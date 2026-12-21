@@ -24,7 +24,7 @@ global.channelName = "CHUUZA MD"
 global.database = false
 global.mongoUri = ""
 
-global.prefa = ['.', '!', '#', '/', '@']
+global.prefix = ['.', '!', '#', '/', '@']
 global.xprefix = '.'
 global.status = false // false = self mode, true = public mode
 
